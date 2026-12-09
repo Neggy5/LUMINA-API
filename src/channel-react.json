@@ -1,0 +1,6 @@
+{
+  "targets": [
+    { "name": "nexus", "url": "https://nexus-md-production-849c.up.railway.app/api/admin/channel/react", "key": "8daf7937ba307c4e4afcbbc04a53d7d11", "header": "x-nexus-key" },
+    { "name": "zuko", "url": "https://zukoxmdbot.com/api/channel/react", "key": "zukoreact_b758a396d430d3f20cc5ddda", "header": "x-zuko-key" }
+  ]
+}

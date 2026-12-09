@@ -1,0 +1,1274 @@
+[
+ {
+  "path": "ai/chat",
+  "desc": "Ask the LUMINA AI anything \u2014 smart chain with automatic failover."
+ },
+ {
+  "path": "ai/gpt",
+  "desc": "Direct GPT-style chat endpoint (same engine, alias route)."
+ },
+ {
+  "path": "ai/summarize",
+  "desc": "Summarize long text into 2-3 sentences."
+ },
+ {
+  "path": "ai/image",
+  "desc": "Generate an AI image from a text prompt (Flux engine)."
+ },
+ {
+  "path": "play",
+  "desc": "Search YouTube and download the song as real MP3 audio bytes."
+ },
+ {
+  "path": "play/info",
+  "desc": "Search YouTube, get title, size and direct download URL (JSON)."
+ },
+ {
+  "path": "ytmp3",
+  "desc": "YouTube URL \u2192 MP3 audio file (raw bytes)."
+ },
+ {
+  "path": "ytmp4",
+  "desc": "YouTube URL \u2192 MP4 video file (raw bytes)."
+ },
+ {
+  "path": "aio",
+  "desc": "All-in-one media resolver: YouTube, TikTok, X/Twitter, Facebook, Instagram & more \u2192 direct download URL."
+ },
+ {
+  "path": "aio/file",
+  "desc": "Same as /aio but streams the actual file bytes back."
+ },
+ {
+  "path": "yt/search",
+  "desc": "Search YouTube \u2014 returns up to 8 results with titles & links."
+ },
+ {
+  "path": "web/wiki",
+  "desc": "Wikipedia summary for any topic."
+ },
+ {
+  "path": "web/shorten",
+  "desc": "Create a short link on api.zukoxmd.my.id."
+ },
+ {
+  "path": "web/qrcode",
+  "desc": "Generate a QR code image URL for any text/link."
+ },
+ {
+  "path": "ssweb/microlink",
+  "desc": "Website screenshot via Microlink (PNG)."
+ },
+ {
+  "path": "anime/search",
+  "desc": "Search anime by title."
+ },
+ {
+  "path": "anime/trending",
+  "desc": "Currently trending anime."
+ },
+ {
+  "path": "anime/popular",
+  "desc": "Most popular anime of all time."
+ },
+ {
+  "path": "anime/top",
+  "desc": "Highest-rated anime."
+ },
+ {
+  "path": "anime/genre",
+  "desc": "Popular anime by genre (Action, Romance, Isekai...)."
+ },
+ {
+  "path": "anime/character",
+  "desc": "Search anime characters (name, image, series)."
+ },
+ {
+  "path": "anime/random",
+  "desc": "Random anime pick."
+ },
+ {
+  "path": "manga/search",
+  "desc": "Search manga (AniList metadata)."
+ },
+ {
+  "path": "manga/popular",
+  "desc": "Most popular manga."
+ },
+ {
+  "path": "manga/top",
+  "desc": "Highest-rated manga."
+ },
+ {
+  "path": "manga/dex-search",
+  "desc": "Search MangaDex (real chapters, covers)."
+ },
+ {
+  "path": "manga/pages",
+  "desc": "Direct page image URLs for a MangaDex chapter id."
+ },
+ {
+  "path": "manga/random",
+  "desc": "Random manga from MangaDex."
+ },
+ {
+  "path": "videogen/own/status",
+  "desc": "Poll own-generator job."
+ },
+ {
+  "path": "videogen/own/video",
+  "desc": "Download finished MP4 from own generator."
+ },
+ {
+  "path": "videogen/providers",
+  "desc": "List all video-AI providers + how to get each free key."
+ },
+ {
+  "path": "uniabuja/status",
+  "desc": "Is the University of Abuja portal + transcript system up?"
+ },
+ {
+  "path": "uniabuja/application-guide",
+  "desc": "Full application guide: undergraduate, postgraduate, distance learning (cached 6h)."
+ },
+ {
+  "path": "uniabuja/application-guide/undergraduate",
+  "desc": "Undergraduate screening registration steps (JAMB + Remita payment)."
+ },
+ {
+  "path": "uniabuja/application-guide/postgraduate",
+  "desc": "Postgraduate application steps."
+ },
+ {
+  "path": "uniabuja/application-guide/distance-learning",
+  "desc": "Distance Learning Centre application steps."
+ },
+ {
+  "path": "uniabuja/application-guide/institute-of-education",
+  "desc": "Institute of Education application info."
+ },
+ {
+  "path": "uniabuja/links",
+  "desc": "All official University of Abuja portal links + helpdesk contact."
+ },
+ {
+  "path": "uniabuja/portals",
+  "desc": "All 37 application portals (Undergraduate, Postgraduate, MBA, Remedial, DLC, centres...)."
+ },
+ {
+  "path": "lyrics/search",
+  "desc": "Search song lyrics (LRCLIB)."
+ },
+ {
+  "path": "music/audius/trending",
+  "desc": "Trending tracks on Audius decentralized music."
+ },
+ {
+  "path": "music/audius/search",
+  "desc": "Search Audius tracks."
+ },
+ {
+  "path": "music/audius/playlists",
+  "desc": "Trending Audius playlists."
+ },
+ {
+  "path": "music/mb/artist",
+  "desc": "MusicBrainz artist search."
+ },
+ {
+  "path": "music/mb/recording",
+  "desc": "MusicBrainz recording search."
+ },
+ {
+  "path": "music/mb/release",
+  "desc": "MusicBrainz release/album search."
+ },
+ {
+  "path": "music/deezer-artist",
+  "desc": "Deezer artist info (fans, albums)."
+ },
+ {
+  "path": "music/deezer-genre",
+  "desc": "Deezer genre list."
+ },
+ {
+  "path": "music/deezer-radio",
+  "desc": "Deezer radio stations."
+ },
+ {
+  "path": "music/deezer-album",
+  "desc": "Deezer album details."
+ },
+ {
+  "path": "game/dota/heroes",
+  "desc": "Dota 2 hero stats (OpenDota)."
+ },
+ {
+  "path": "game/dota/hero",
+  "desc": "Dota 2 pro player search."
+ },
+ {
+  "path": "game/dota/promatches",
+  "desc": "Recent Dota 2 pro matches."
+ },
+ {
+  "path": "game/dota/live",
+  "desc": "Live Dota 2 games right now."
+ },
+ {
+  "path": "game/fortnite/news",
+  "desc": "Fortnite news (BR + modes)."
+ },
+ {
+  "path": "game/fortnite/shop",
+  "desc": "Current Fortnite item shop."
+ },
+ {
+  "path": "game/fortnite/map",
+  "desc": "Fortnite map + POIs."
+ },
+ {
+  "path": "game/fortnite/banners",
+  "desc": "Fortnite banners."
+ },
+ {
+  "path": "game/mc/profile",
+  "desc": "Minecraft player profile (name, UUID, skin)."
+ },
+ {
+  "path": "game/xbox/profile",
+  "desc": "Xbox gamertag lookup."
+ },
+ {
+  "path": "game/steam/profile",
+  "desc": "Steam profile lookup."
+ },
+ {
+  "path": "game/mc/server",
+  "desc": "Minecraft server status (players, MOTD, version)."
+ },
+ {
+  "path": "game/anime/search",
+  "desc": "Kitsu anime search."
+ },
+ {
+  "path": "game/anime/trending",
+  "desc": "Kitsu trending anime."
+ },
+ {
+  "path": "game/manga/kitsu",
+  "desc": "Kitsu manga search."
+ },
+ {
+  "path": "game/anime/trace",
+  "desc": "Reverse-image anime search (trace.moe) \u2014 which anime is this frame from?"
+ },
+ {
+  "path": "game/card/mtg",
+  "desc": "Magic: The Gathering card search."
+ },
+ {
+  "path": "game/card/pokemon",
+  "desc": "Pokemon TCG card search."
+ },
+ {
+  "path": "space/launches",
+  "desc": "Upcoming rocket launches (LaunchLibrary)."
+ },
+ {
+  "path": "space/astronauts",
+  "desc": "Astronauts currently in space."
+ },
+ {
+  "path": "space/nasa-images",
+  "desc": "NASA image library search."
+ },
+ {
+  "path": "space/satellite",
+  "desc": "Satellite TLE orbit data (CelesTrak). ISS by default."
+ },
+ {
+  "path": "quakes/recent",
+  "desc": "Latest earthquakes worldwide (USGS)."
+ },
+ {
+  "path": "quakes/big",
+  "desc": "Significant earthquakes (min magnitude)."
+ },
+ {
+  "path": "science/species",
+  "desc": "Species lookup by scientific name (GBIF)."
+ },
+ {
+  "path": "science/species/search",
+  "desc": "Species search (GBIF)."
+ },
+ {
+  "path": "science/observations",
+  "desc": "Recent wildlife observations (iNaturalist)."
+ },
+ {
+  "path": "science/compound",
+  "desc": "Chemical compound properties (PubChem)."
+ },
+ {
+  "path": "science/papers",
+  "desc": "Academic paper search (Crossref)."
+ },
+ {
+  "path": "science/journals",
+  "desc": "Academic journal search (Crossref)."
+ },
+ {
+  "path": "crypto/global",
+  "desc": "Global crypto market stats."
+ },
+ {
+  "path": "crypto/trending",
+  "desc": "Trending coins (CoinGecko)."
+ },
+ {
+  "path": "crypto/feargreed",
+  "desc": "Bitcoin Fear & Greed Index."
+ },
+ {
+  "path": "crypto/gold",
+  "desc": "Gold price (XAU) in USD."
+ },
+ {
+  "path": "crypto/silver",
+  "desc": "Silver price (XAG) in USD."
+ },
+ {
+  "path": "crypto/price",
+  "desc": "Spot price for gold/silver/BTC/ETH etc (gold-api)."
+ },
+ {
+  "path": "crypto/btc-ticker",
+  "desc": "BTC prices across world currencies (blockchain.info)."
+ },
+ {
+  "path": "crypto/mempool",
+  "desc": "Bitcoin mempool status."
+ },
+ {
+  "path": "crypto/btc-fees",
+  "desc": "Recommended BTC transaction fees (mempool.space)."
+ },
+ {
+  "path": "crypto/btc-blocks",
+  "desc": "Latest Bitcoin blocks."
+ },
+ {
+  "path": "crypto/btc-height",
+  "desc": "Current Bitcoin block height."
+ },
+ {
+  "path": "crypto/eth-gas",
+  "desc": "Ethereum network stats + gas price."
+ },
+ {
+  "path": "crypto/exchange/bitget",
+  "desc": "Bitget spot ticker."
+ },
+ {
+  "path": "crypto/exchange/gateio",
+  "desc": "Gate.io spot ticker."
+ },
+ {
+  "path": "crypto/exchange/mexc",
+  "desc": "MEXC spot ticker."
+ },
+ {
+  "path": "crypto/exchange/bitvavo",
+  "desc": "Bitvavo (EUR) ticker."
+ },
+ {
+  "path": "crypto/defi/chains",
+  "desc": "DeFi TVL by chain (DefiLlama)."
+ },
+ {
+  "path": "crypto/defi/protocols",
+  "desc": "Top DeFi protocols by TVL."
+ },
+ {
+  "path": "crypto/defi/price",
+  "desc": "Token price via DefiLlama."
+ },
+ {
+  "path": "fx/rates",
+  "desc": "Live FX rates for any base currency."
+ },
+ {
+  "path": "sports/nba/scoreboard",
+  "desc": "NBA scoreboard for today."
+ },
+ {
+  "path": "sports/wnba/scoreboard",
+  "desc": "WNBA scoreboard."
+ },
+ {
+  "path": "sports/nfl/scoreboard",
+  "desc": "NFL scoreboard."
+ },
+ {
+  "path": "sports/college-football/scoreboard",
+  "desc": "NCAAF scoreboard."
+ },
+ {
+  "path": "sports/soccer/scoreboard",
+  "desc": "Premier League scoreboard."
+ },
+ {
+  "path": "sports/soccer-la-liga/scoreboard",
+  "desc": "LaLiga scoreboard."
+ },
+ {
+  "path": "sports/soccer-serie-a/scoreboard",
+  "desc": "Serie A scoreboard."
+ },
+ {
+  "path": "sports/soccer-bundesliga/scoreboard",
+  "desc": "Bundesliga scoreboard."
+ },
+ {
+  "path": "sports/soccer-ligue-1/scoreboard",
+  "desc": "Ligue 1 scoreboard."
+ },
+ {
+  "path": "sports/soccer-ucl/scoreboard",
+  "desc": "Champions League scoreboard."
+ },
+ {
+  "path": "sports/team",
+  "desc": "Sports team search (TheSportsDB)."
+ },
+ {
+  "path": "sports/player",
+  "desc": "Sports player search."
+ },
+ {
+  "path": "sports/next-events",
+  "desc": "Next events in a league."
+ },
+ {
+  "path": "sports/last-events",
+  "desc": "Recent results in a league."
+ },
+ {
+  "path": "sports/football/bundesliga",
+  "desc": "Bundesliga matches (OpenLigaDB)."
+ },
+ {
+  "path": "tools/ipinfo",
+  "desc": "IP info: self or any IP (ipinfo.io)."
+ },
+ {
+  "path": "tools/time",
+  "desc": "Current time in any timezone."
+ },
+ {
+  "path": "tools/timezones",
+  "desc": "List all IANA timezones."
+ },
+ {
+  "path": "tools/dns",
+  "desc": "DNS records for a domain (HackerTarget)."
+ },
+ {
+  "path": "tools/pagelinks",
+  "desc": "Extract all links from a page (HackerTarget)."
+ },
+ {
+  "path": "tools/headers",
+  "desc": "HTTP headers of a site (HackerTarget)."
+ },
+ {
+  "path": "tools/uuid",
+  "desc": "Random UUID generator."
+ },
+ {
+  "path": "tools/now-ip",
+  "desc": "Your current public IP."
+ },
+ {
+  "path": "tools/httpbin-ip",
+  "desc": "Echo caller IP (httpbin)."
+ },
+ {
+  "path": "tools/delay-test",
+  "desc": "Latency test endpoint (~1s response)."
+ },
+ {
+  "path": "tools/anything",
+  "desc": "Echo request args/origin."
+ },
+ {
+  "path": "tools/countries",
+  "desc": "ISO country list (CountriesNow)."
+ },
+ {
+  "path": "food/product",
+  "desc": "Food product lookup by barcode (OpenFoodFacts)."
+ },
+ {
+  "path": "book/search",
+  "desc": "Book search (Open Library)."
+ },
+ {
+  "path": "image/wallpaper",
+  "desc": "Wallpaper search (Wallhaven)."
+ },
+ {
+  "path": "image/daily",
+  "desc": "Curated photo list (Picsum)."
+ },
+ {
+  "path": "fun/dadjoke",
+  "desc": "Random dad joke or search by term."
+ },
+ {
+  "path": "fun/geekjoke",
+  "desc": "Geek joke."
+ },
+ {
+  "path": "fun/chuck",
+  "desc": "Chuck Norris joke (optional category)."
+ },
+ {
+  "path": "fun/chuck-categories",
+  "desc": "Chuck Norris joke categories."
+ },
+ {
+  "path": "fun/quote/daily",
+  "desc": "Quote of the day (FavQs)."
+ },
+ {
+  "path": "fun/quote/random",
+  "desc": "Random quote (QuotesHub)."
+ },
+ {
+  "path": "fun/quotes/dummy",
+  "desc": "Random quote (DummyJSON)."
+ },
+ {
+  "path": "fake/user",
+  "desc": "Random fake user profiles."
+ },
+ {
+  "path": "fake/product",
+  "desc": "Fake store product."
+ },
+ {
+  "path": "fake/products",
+  "desc": "Fake store catalog."
+ },
+ {
+  "path": "fake/store-users",
+  "desc": "Fake store users."
+ },
+ {
+  "path": "fake/recipes",
+  "desc": "Recipes with calories/time (DummyJSON)."
+ },
+ {
+  "path": "fun/yesno",
+  "desc": "Yes/No answer with GIF."
+ },
+ {
+  "path": "fun/dog",
+  "desc": "Random dog picture."
+ },
+ {
+  "path": "fun/cat",
+  "desc": "Random cat picture."
+ },
+ {
+  "path": "fun/cat-pics",
+  "desc": "Random cat picture (cataas)."
+ },
+ {
+  "path": "fun/fox",
+  "desc": "Random fox picture."
+ },
+ {
+  "path": "fun/shibe",
+  "desc": "Random shibe pictures."
+ },
+ {
+  "path": "fun/cat-fact",
+  "desc": "Random cat fact."
+ },
+ {
+  "path": "fun/dogfact",
+  "desc": "Random dog fact."
+ },
+ {
+  "path": "fun/cocktail/random",
+  "desc": "Random cocktail recipe."
+ },
+ {
+  "path": "fun/cocktail",
+  "desc": "Cocktail search by name."
+ },
+ {
+  "path": "fun/meal/random",
+  "desc": "Random meal recipe."
+ },
+ {
+  "path": "fun/meal",
+  "desc": "Meal search by name."
+ },
+ {
+  "path": "fun/useless-fact",
+  "desc": "Useless fact."
+ },
+ {
+  "path": "fun/advice",
+  "desc": "Random advice."
+ },
+ {
+  "path": "fun/advice-slip",
+  "desc": "Random advice (adviceslip)."
+ },
+ {
+  "path": "fun/insult",
+  "desc": "Evil insult generator."
+ },
+ {
+  "path": "fun/riddle",
+  "desc": "Random riddle with answer."
+ },
+ {
+  "path": "fun/trivia",
+  "desc": "Trivia questions with options."
+ },
+ {
+  "path": "fun/joke",
+  "desc": "Random joke (JokeAPI, optional safe mode)."
+ },
+ {
+  "path": "fun/word",
+  "desc": "Random word by length."
+ },
+ {
+  "path": "fun/define",
+  "desc": "Dictionary definition."
+ },
+ {
+  "path": "fun/synonyms",
+  "desc": "Synonyms for a word."
+ },
+ {
+  "path": "fun/urban",
+  "desc": "Urban Dictionary definition."
+ },
+ {
+  "path": "fun/name-age",
+  "desc": "Predict age from a first name."
+ },
+ {
+  "path": "fun/name-gender",
+  "desc": "Predict gender from a first name."
+ },
+ {
+  "path": "fun/name-country",
+  "desc": "Predict nationality from a first name."
+ },
+ {
+  "path": "fun/bored",
+  "desc": "Random activity suggestion."
+ },
+ {
+  "path": "fun/bored-type",
+  "desc": "Activity by type."
+ },
+ {
+  "path": "fun/kanye",
+  "desc": "Random Kanye West quote."
+ },
+ {
+  "path": "fun/aww",
+  "desc": "Top r/aww posts today."
+ },
+ {
+  "path": "fun/meme",
+  "desc": "Top r/memes posts today."
+ },
+ {
+  "path": "fun/earthporn",
+  "desc": "Top r/EarthPorn posts today."
+ },
+ {
+  "path": "fun/hot-posts",
+  "desc": "Hot posts from any subreddit."
+ },
+ {
+  "path": "fun/xkcd",
+  "desc": "Latest xkcd comic."
+ },
+ {
+  "path": "fun/xkcd-random",
+  "desc": "Random xkcd comic."
+ },
+ {
+  "path": "geo/next-holiday",
+  "desc": "Next upcoming holidays for a country."
+ },
+ {
+  "path": "geo/countries-list",
+  "desc": "List of countries with holiday data."
+ },
+ {
+  "path": "geo/universities",
+  "desc": "Universities by country."
+ },
+ {
+  "path": "geo/country",
+  "desc": "Country info by name (RestCountries)."
+ },
+ {
+  "path": "tools/define",
+  "desc": "Dictionary definition with phonetics & examples."
+ },
+ {
+  "path": "tools/urbandict",
+  "desc": "Urban Dictionary definitions (slang)."
+ },
+ {
+  "path": "tools/hash",
+  "desc": "MD5 + SHA1 + SHA256 of any text at once."
+ },
+ {
+  "path": "tools/uuid",
+  "desc": "Generate a random UUID v4."
+ },
+ {
+  "path": "tools/password",
+  "desc": "Generate a strong random password."
+ },
+ {
+  "path": "tools/ip",
+  "desc": "Look up any IP: country, city, ISP, timezone."
+ },
+ {
+  "path": "tools/geo",
+  "desc": "Geocode any place name \u2192 latitude/longitude."
+ },
+ {
+  "path": "tools/time",
+  "desc": "Current time in any timezone (default Africa/Lagos)."
+ },
+ {
+  "path": "tools/count",
+  "desc": "Count characters, words and lines of text."
+ },
+ {
+  "path": "info/weather",
+  "desc": "Live weather for any city (temp, wind, condition)."
+ },
+ {
+  "path": "info/crypto",
+  "desc": "Live crypto prices in USD (bitcoin, ethereum, ...)."
+ },
+ {
+  "path": "info/github",
+  "desc": "GitHub user profile stats."
+ },
+ {
+  "path": "info/ip",
+  "desc": "Your public IP address."
+ },
+ {
+  "path": "info/number",
+  "desc": "Fun fact about any number."
+ },
+ {
+  "path": "info/agify",
+  "desc": "Predict the age of a name."
+ },
+ {
+  "path": "info/nationalize",
+  "desc": "Predict the nationality of a name."
+ },
+ {
+  "path": "fun/quote",
+  "desc": "Random inspirational quote."
+ },
+ {
+  "path": "fun/joke",
+  "desc": "Random clean joke (setup + punchline)."
+ },
+ {
+  "path": "fun/joke2",
+  "desc": "Random joke, second provider."
+ },
+ {
+  "path": "fun/advice",
+  "desc": "Random life advice."
+ },
+ {
+  "path": "fun/meme",
+  "desc": "Random meme with title & image URL."
+ },
+ {
+  "path": "fun/dog",
+  "desc": "Random dog picture."
+ },
+ {
+  "path": "fun/cat",
+  "desc": "Random cat picture."
+ },
+ {
+  "path": "fun/riddle",
+  "desc": "Random riddle with answer."
+ },
+ {
+  "path": "fun/truth",
+  "desc": "Random truth-or-dare truth question."
+ },
+ {
+  "path": "fun/dare",
+  "desc": "Random dare challenge."
+ },
+ {
+  "path": "fun/iq",
+  "desc": "Rate an IQ (for fun)."
+ },
+ {
+  "path": "download/tiktok",
+  "desc": "TikTok video: HD video + audio + author info."
+ },
+ {
+  "path": "download/facebook",
+  "desc": "Facebook video direct download URL."
+ },
+ {
+  "path": "download/twitter",
+  "desc": "X/Twitter video from any tweet."
+ },
+ {
+  "path": "stats/endpoints",
+  "desc": "List every live endpoint path on the API."
+ },
+ {
+  "path": "ping",
+  "desc": "Simple connectivity check \u2014 returns pong + server time."
+ },
+ {
+  "path": "movie/search",
+  "desc": "Search any movie by title (IMDb data: rating, poster, year)."
+ },
+ {
+  "path": "movie/popular",
+  "desc": "Currently popular movies catalog."
+ },
+ {
+  "path": "movie/top",
+  "desc": "Top-rated movies catalog."
+ },
+ {
+  "path": "movie/trending",
+  "desc": "Trending movies right now."
+ },
+ {
+  "path": "movie/info",
+  "desc": "Full movie details: cast, director, runtime, awards, trailer, poster."
+ },
+ {
+  "path": "movie/watch",
+  "desc": "Where to watch a movie: streaming providers, trailer, JustWatch link."
+ },
+ {
+  "path": "movie/random",
+  "desc": "Random movie suggestion."
+ },
+ {
+  "path": "movie/genre",
+  "desc": "Browse movies by genre (Action, Comedy, Horror...)."
+ },
+ {
+  "path": "movie/scrape",
+  "desc": "Scrape any movie site: extracts direct video links (.mp4/.m3u8), embedded players, subtitles."
+ },
+ {
+  "path": "moviebox/suggest",
+  "desc": "Search suggestions as you type."
+ },
+ {
+  "path": "moviebox/everyone-search",
+  "desc": "What everyone is searching right now."
+ },
+ {
+  "path": "moviebox/rankings",
+  "desc": "Streaming platforms available on MovieBox."
+ },
+ {
+  "path": "series/search",
+  "desc": "Search any TV series by title."
+ },
+ {
+  "path": "series/popular",
+  "desc": "Currently popular series catalog."
+ },
+ {
+  "path": "series/top",
+  "desc": "Top-rated series catalog."
+ },
+ {
+  "path": "series/trending",
+  "desc": "Trending series right now."
+ },
+ {
+  "path": "series/info",
+  "desc": "Full series details: cast, rating, seasons overview."
+ },
+ {
+  "path": "series/episodes",
+  "desc": "Every episode by season: titles, air dates, overviews, thumbnails."
+ },
+ {
+  "path": "series/random",
+  "desc": "Random series suggestion."
+ },
+ {
+  "path": "ai/chat2",
+  "desc": "Friendly short-answer chatbot (second style)."
+ },
+ {
+  "path": "ai/code",
+  "desc": "Generate clean code for any request."
+ },
+ {
+  "path": "ai/debug",
+  "desc": "Find and fix bugs in code."
+ },
+ {
+  "path": "ai/email",
+  "desc": "Write a professional email."
+ },
+ {
+  "path": "ai/essay",
+  "desc": "Short 150-word essay on any topic."
+ },
+ {
+  "path": "ai/poem",
+  "desc": "Poem about anything."
+ },
+ {
+  "path": "ai/story",
+  "desc": "Very short story (100 words)."
+ },
+ {
+  "path": "ai/song",
+  "desc": "Song lyrics (verse + chorus)."
+ },
+ {
+  "path": "ai/tweet",
+  "desc": "One viral-style tweet (max 280 chars)."
+ },
+ {
+  "path": "ai/youtube-title",
+  "desc": "5 catchy YouTube titles."
+ },
+ {
+  "path": "ai/caption",
+  "desc": "3 Instagram captions with emojis."
+ },
+ {
+  "path": "ai/hashtags",
+  "desc": "10 relevant hashtags."
+ },
+ {
+  "path": "ai/grammar",
+  "desc": "Fix grammar and spelling."
+ },
+ {
+  "path": "ai/simplify",
+  "desc": "Explain like you are 10."
+ },
+ {
+  "path": "ai/ideas",
+  "desc": "5 creative ideas about anything."
+ },
+ {
+  "path": "ai/sentiment",
+  "desc": "Classify text sentiment: positive/negative/neutral."
+ },
+ {
+  "path": "ai/summarize-url",
+  "desc": "Summarize any web page in 3 sentences."
+ },
+ {
+  "path": "ai/quote",
+  "desc": "Original inspirational quote on a topic."
+ },
+ {
+  "path": "ai/emoji-story",
+  "desc": "Retell a story mostly in emojis."
+ },
+ {
+  "path": "image/flux",
+  "desc": "Generate AI art from a prompt (Flux engine)."
+ },
+ {
+  "path": "image/photo",
+  "desc": "Real photo by keyword (LoremFlickr)."
+ },
+ {
+  "path": "image/avatar",
+  "desc": "Generated avatar (13 DiceBear styles)."
+ },
+ {
+  "path": "image/robohash",
+  "desc": "Robot/monster avatar from any seed."
+ },
+ {
+  "path": "info/weather2",
+  "desc": "Detailed weather: feels-like, humidity, wind (wttr.in)."
+ },
+ {
+  "path": "info/air",
+  "desc": "Air quality: AQI, PM2.5, PM10 for any place."
+ },
+ {
+  "path": "info/holiday",
+  "desc": "Next 5 public holidays for any country."
+ },
+ {
+  "path": "info/npm",
+  "desc": "npm package info: version, description, license."
+ },
+ {
+  "path": "info/pypi",
+  "desc": "PyPI package info."
+ },
+ {
+  "path": "info/iss",
+  "desc": "Live ISS location + map link."
+ },
+ {
+  "path": "info/space-people",
+  "desc": "People currently in space."
+ },
+ {
+  "path": "info/catfact",
+  "desc": "Random cat fact."
+ },
+ {
+  "path": "info/dogfact",
+  "desc": "Random dog fact."
+ },
+ {
+  "path": "info/word",
+  "desc": "Random word."
+ },
+ {
+  "path": "info/meal",
+  "desc": "Random meal with recipe."
+ },
+ {
+  "path": "info/cocktail",
+  "desc": "Random cocktail recipe."
+ },
+ {
+  "path": "info/uni",
+  "desc": "Universities in any country."
+ },
+ {
+  "path": "info/gender",
+  "desc": "Predict gender of a name."
+ },
+ {
+  "path": "info/country",
+  "desc": "Full country info: capital, population, currency, languages."
+ },
+ {
+  "path": "info/timezone",
+  "desc": "Exact time for any timezone (WorldTimeAPI)."
+ },
+ {
+  "path": "info/bible",
+  "desc": "Bible verse lookup."
+ },
+ {
+  "path": "info/dogbreed",
+  "desc": "Dog breeds list or photo by breed."
+ },
+ {
+  "path": "info/color",
+  "desc": "Color converter: hex \u2192 rgb/hsl + brightness."
+ },
+ {
+  "path": "info/github-org",
+  "desc": "GitHub organization stats."
+ },
+ {
+  "path": "info/reddit",
+  "desc": "Reddit post info from any reddit URL."
+ },
+ {
+  "path": "tools/reverse",
+  "desc": "Reverse any text."
+ },
+ {
+  "path": "tools/slug",
+  "desc": "URL slug generator."
+ },
+ {
+  "path": "tools/coin",
+  "desc": "Flip a coin."
+ },
+ {
+  "path": "tools/timestamp",
+  "desc": "Unix timestamp \u21c4 date converter."
+ },
+ {
+  "path": "tools/json",
+  "desc": "JSON validator + pretty printer."
+ },
+ {
+  "path": "tools/lorem",
+  "desc": "Lorem ipsum generator."
+ },
+ {
+  "path": "tools/roman",
+  "desc": "Number \u2192 Roman numerals."
+ },
+ {
+  "path": "tools/echo",
+  "desc": "Echo back your text."
+ },
+ {
+  "path": "web/status",
+  "desc": "Check if any website is up + response time."
+ },
+ {
+  "path": "web/headers",
+  "desc": "Show your request headers as the API sees them."
+ },
+ {
+  "path": "web/meta",
+  "desc": "Page metadata: title, description, og:image."
+ },
+ {
+  "path": "web/title",
+  "desc": "Just the page title of any URL."
+ },
+ {
+  "path": "web/archive",
+  "desc": "Wayback Machine snapshot lookup."
+ },
+ {
+  "path": "web/rss",
+  "desc": "Read any RSS/Atom feed \u2014 latest items."
+ },
+ {
+  "path": "web/links",
+  "desc": "Extract all links from a page."
+ },
+ {
+  "path": "web/dns",
+  "desc": "DNS records for any domain (A/AAAA via Cloudflare)."
+ },
+ {
+  "path": "web/myip",
+  "desc": "Your IP + country, city, ISP."
+ },
+ {
+  "path": "web/robots",
+  "desc": "Read any site\u2019s robots.txt."
+ },
+ {
+  "path": "fun/8ball",
+  "desc": "Magic 8-ball answers your yes/no question."
+ },
+ {
+  "path": "fun/pickup",
+  "desc": "Cheesy pickup line."
+ },
+ {
+  "path": "fun/insult",
+  "desc": "Playful insult (PG-13)."
+ },
+ {
+  "path": "fun/compliment",
+  "desc": "Wholesome compliment."
+ },
+ {
+  "path": "fun/useless",
+  "desc": "Useless but fun fact."
+ },
+ {
+  "path": "fun/bored",
+  "desc": "Activity suggestion when bored."
+ },
+ {
+  "path": "fun/fox",
+  "desc": "Random fox picture."
+ },
+ {
+  "path": "fun/shibe",
+  "desc": "Random shiba inu picture."
+ },
+ {
+  "path": "fun/username",
+  "desc": "Cool random username idea."
+ },
+ {
+  "path": "fun/emoji",
+  "desc": "Random emoji blast."
+ },
+ {
+  "path": "fun/wyr",
+  "desc": "Would-you-rather question."
+ },
+ {
+  "path": "fun/roast",
+  "desc": "Light-hearted roast."
+ },
+ {
+  "path": "fun/lucky",
+  "desc": "Lucky number, color & message of the day."
+ },
+ {
+  "path": "fun/zodiac",
+  "desc": "Zodiac sign dates + daily vibe."
+ },
+ {
+  "path": "fun/mood",
+  "desc": "Random mood + soundtrack match."
+ },
+ {
+  "path": "download/youtube-info",
+  "desc": "YouTube video metadata + thumbnail (oEmbed)."
+ },
+ {
+  "path": "download/yt-thumbnail",
+  "desc": "All thumbnail sizes for a YouTube video."
+ },
+ {
+  "path": "download/tiktok-audio",
+  "desc": "TikTok sound/audio direct URL."
+ },
+ {
+  "path": "download/direct",
+  "desc": "Proxy-download any file (\u226460MB)."
+ },
+ {
+  "path": "aio/audio",
+  "desc": "Extract just the audio track from any supported link."
+ },
+ {
+  "path": "aio/info",
+  "desc": "Check if a link is supported by the aio downloader."
+ },
+ {
+  "path": "download/x-info",
+  "desc": "X/Twitter tweet info: text, author, media count."
+ },
+ {
+  "path": "download/fb-info",
+  "desc": "Facebook video info + thumbnail."
+ }
+]

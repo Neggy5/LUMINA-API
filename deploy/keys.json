@@ -1,0 +1,525 @@
+{
+  "lumina_master_9f3Kv2Xq8wR7nT5e": {
+    "name": "owner",
+    "plan": "owner",
+    "calls": 4746,
+    "created": 1793268779670,
+    "day": "2026-11-03",
+    "dayCalls": 0
+  },
+  "lumina_demo_2026": {
+    "name": "demo",
+    "plan": "demo",
+    "calls": 133,
+    "created": 1793268779670
+  },
+  "lumina_da2c81f01a7a0f402a519cfe91733252": {
+    "name": "ebubewisdom006",
+    "plan": "free",
+    "calls": 101,
+    "created": 1793284790638,
+    "owner": "ebubewisdom006@gmail.com",
+    "day": "2026-11-03",
+    "dayCalls": 4
+  },
+  "lumina_b35f05ef3ea61963684f6b542dfb5515": {
+    "name": "Grok Test",
+    "plan": "free",
+    "calls": 1,
+    "created": 1793291711507,
+    "day": "2026-10-29",
+    "dayCalls": 1
+  },
+  "lumina_70e252f640a91ba3626a1c32db3bc137": {
+    "name": "nocaptcha",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793293488314
+  },
+  "lumina_4bc569ec5d16256dac2279cf04704e0a": {
+    "name": "OwnerVerified",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793295982070,
+    "email": "preciousbassey758@gmail.com",
+    "verified": true
+  },
+  "lumina_09c7f2e082a1e3acae0473e7580af94a": {
+    "name": "Smady",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793340102335
+  },
+  "lumina_bbaff4eb0434a5c43f3c2ca1a9db9444": {
+    "name": "JOE",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793341659307
+  },
+  "lumina_67408bcd70b1e022e4f2c62026fdbe1a": {
+    "name": "JOE",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793341684394
+  },
+  "lumina_8fa227c148628cbb411c18acba0e1ff9": {
+    "name": "Haney",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793342556407,
+    "disabled": true
+  },
+  "lumina_2d68a5002530fccdc8633582f9de9681": {
+    "name": "Haney",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793342570876,
+    "disabled": true
+  },
+  "lumina_5d2e6447c6b8e742ac02bff77420e327": {
+    "name": "bimu",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793352886631
+  },
+  "lumina_b0f3289e3ad9d40cfb217de6fad57c9d": {
+    "name": "Chayan",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793353235451
+  },
+  "lumina_d2fb5cbd987df14fcad182626cfc2dae": {
+    "name": "SCOTTY",
+    "plan": "free",
+    "calls": 4,
+    "created": 1793354421390,
+    "day": "2026-10-30",
+    "dayCalls": 4
+  },
+  "lumina_17df08f7b34cf524c1a8e1c69472c06f": {
+    "name": "Test key",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793365517940
+  },
+  "lumina_8d6b99659ed92d6b9acf60bb82d69717": {
+    "name": "Boss",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793379036664
+  },
+  "lumina_77160267fbac015de1c0aaa8874555d9": {
+    "name": "Hi",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793380122401
+  },
+  "lumina_d01880e77705f8b5804a28c93cb9fbc5": {
+    "name": "Luna",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793381038979
+  },
+  "lumina_f434a4ea6674f902390539b4e9999291": {
+    "name": "Mbuzi",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793385504446
+  },
+  "lumina_230b47fe9308fd2d02e8dde238116b11": {
+    "name": "Mbuzi",
+    "plan": "free",
+    "calls": 10,
+    "created": 1793385720601,
+    "day": "2026-10-30",
+    "dayCalls": 10
+  },
+  "lumina_23d296cdd12de588bdb402596b224700": {
+    "name": "Jeremiah",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793397150462
+  },
+  "lumina_a569cb3afd09d6fbf0f68d7ed0e21d86": {
+    "name": "Jeremiah",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793397182469
+  },
+  "lumina_ed2f6ad1859dbc98b65254b91107509e": {
+    "name": "Lenzorah",
+    "plan": "free",
+    "calls": 330,
+    "created": 1793400611639,
+    "day": "2026-11-01",
+    "dayCalls": 43
+  },
+  "lumina_8fc559b452d06f6afce688cc841cee4d": {
+    "name": "darasimiadebanjo32",
+    "plan": "free",
+    "calls": 200,
+    "created": 1793407607147,
+    "email": "darasimiadebanjo32@gmail.com",
+    "verified": true,
+    "day": "2026-10-31",
+    "dayCalls": 200
+  },
+  "lumina_7c651c88e6b606a9affaa4d7ce2ab5f8": {
+    "name": "darasimiadebayo123",
+    "plan": "free",
+    "calls": 38,
+    "created": 1793450760230,
+    "email": "darasimiadebayo123@gmail.com",
+    "verified": true,
+    "day": "2026-10-31",
+    "dayCalls": 38
+  },
+  "lumina_2ae11025039e981476ff463168ca3408": {
+    "name": "Bysemnome",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793474843977
+  },
+  "lumina_1a274dac13153c3f1b29975b5e95fd32": {
+    "name": "Boss",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793481601667
+  },
+  "lumina_65f825903ed6ec1ff5f2e185f01e072a": {
+    "name": "Bonne",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793499153026
+  },
+  "lumina_1909c0f00d68c4e61ae2df37bc649c17": {
+    "name": "ZUKO bot",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793499564389
+  },
+  "lumina_504a1ac8878df3d8c8868b938d56dbf2": {
+    "name": "ZUKO bot",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793499577103
+  },
+  "lumina_448c78d3823750d33bc1e3fa555e9f60": {
+    "name": "Void x bot",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793503569567
+  },
+  "lumina_5b24745151a394a2d05ee786a8467b63": {
+    "name": "Thuglife",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793508016914
+  },
+  "lumina_255249ba910c97477443147fe6cb946e": {
+    "name": "Chishti",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793512471922
+  },
+  "lumina_17a4306c77ed85b610e631584ccb58f2": {
+    "name": "Samuel",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793521476517
+  },
+  "lumina_2eb3ff77d395b86da5738bec465bbc56": {
+    "name": "Owethu Mangamahle",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793525537022
+  },
+  "lumina_8daa0867c39ecbb700cf92b59894ccaf": {
+    "name": "OGM",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793525559698
+  },
+  "lumina_c8f9a7084f339b8e3046a297c47b4dfe": {
+    "name": "Iconic B",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793535546896
+  },
+  "lumina_bf9a6b3b59eecc7c86651dc08692a45f": {
+    "name": "Daniel",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793536003813
+  },
+  "lumina_5cf968e00d23ce2d2ba29c704f1667bd": {
+    "name": "Prince mini",
+    "plan": "free",
+    "calls": 1,
+    "created": 1793536437038,
+    "day": "2026-11-01",
+    "dayCalls": 1
+  },
+  "lumina_293d6beb8d039276bba54c8f534c50a5": {
+    "name": "Victory",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793536551427
+  },
+  "lumina_79c9996a3285a4c9620cf10299ed10df": {
+    "name": "Victory",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793536742334
+  },
+  "lumina_65a54c95c8c04acf47196f7988c6c13d": {
+    "name": "Okruuuuu",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793536825823
+  },
+  "lumina_0f7b0d45c9ea1c48b0012565bd7dd20f": {
+    "name": "someone",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793548200520
+  },
+  "lumina_37282e895ff230687a66f8c1fa88e64b": {
+    "name": "Wisdom",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793555043106
+  },
+  "lumina_ab0641a49a193c907fc5b00e531533a5": {
+    "name": "akb285557@gmail.com",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793591585157
+  },
+  "lumina_934a69b8f8f3124acb34b5131521f372": {
+    "name": "akb285557@gmail.com",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793591602364
+  },
+  "lumina_611b95a3d1ffd7e948fa95bbb7da0144": {
+    "name": "Brany",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793602071279
+  },
+  "lumina_405a159fc7b58c0b72959849617bd7d7": {
+    "name": "Jack",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793608707362
+  },
+  "lumina_802c0681ea0ad426cb1104fcd875f8d4": {
+    "name": "Kaystore",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793690439077
+  },
+  "lumina_1f37bac74ebec2db9ff85b0a88e962de": {
+    "name": "Syemino",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793695676860
+  },
+  "lumina_e768787aa1ad6c213a1143f172eaaa0b": {
+    "name": "SÃNN 🖤🥼",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793696847550
+  },
+  "lumina_78a0f6a282f52f6f10ecd5ee5f158f6b": {
+    "name": "RaJoyBlack3",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793697090731
+  },
+  "lumina_aaeb1dcae17e3e1df6f0c75c68958975": {
+    "name": "Youyou bot",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793700109452
+  },
+  "lumina_d343552ed7d20237c5b4da7a4586d729": {
+    "name": "Legend",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793707259721
+  },
+  "lumina_fb376eccd3a0f00aeddcb199565f57ae": {
+    "name": "Maxwell",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793727511318
+  },
+  "lumina_77bf241cb97e08f062eacf6a8351b00a": {
+    "name": "Max",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793727789898
+  },
+  "lumina_f3e2e16471ee835ce44be73a5a646b19": {
+    "name": "Ss",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793747476681
+  },
+  "lumina_552c703438d5b0ffba69bd295e0b0187": {
+    "name": "Alya",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793778718285
+  },
+  "lumina_9c0a5a8b6db5c5b3c2145ab09edc23de": {
+    "name": "Quam",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793796702556
+  },
+  "lumina_9ea900f5a51df577a290de5e58f54cb7": {
+    "name": "darasimiadebanjo32",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793804244733,
+    "email": "darasimiadebanjo32@gmail.com",
+    "verified": true
+  },
+  "lumina_c6ebc4691dbc51e326527243373a8a7c": {
+    "name": "Zyra.ia",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793807116099
+  },
+  "lumina_6534b1e1ba4fa528bdb8f75bd5ddbe7c": {
+    "name": "Iconic B",
+    "plan": "free",
+    "calls": 0,
+    "created": 1793899646021
+  },
+  "lumina_2b9497b1dceb632ebd86363ec800a505": {
+    "name": "Rizwan",
+    "plan": "free",
+    "calls": 0,
+    "created": 1794391375939
+  },
+  "lumina_069035018b1a3b0bbf54cbcfec178419": {
+    "name": "Rizwan",
+    "plan": "free",
+    "calls": 0,
+    "created": 1794399381838
+  },
+  "lumina_927f51f56852c6a5361175a6926c9309": {
+    "name": "rizwan",
+    "plan": "free",
+    "calls": 0,
+    "created": 1794399461462
+  },
+  "lumina_41b0dc96944cbf0547951a41cc504ac0": {
+    "name": "Rizwan",
+    "plan": "free",
+    "calls": 0,
+    "created": 1794401878634
+  },
+  "lumina_b3ceacf0d23200843075d978a8b8b152": {
+    "name": "Mubarak",
+    "plan": "free",
+    "calls": 0,
+    "created": 1794502595483
+  },
+  "lumina_9fe87ff4058a3712edab3c3472df4c18": {
+    "name": "Bot",
+    "plan": "free",
+    "calls": 0,
+    "created": 1794838369448
+  },
+  "lumina_f633914fb1a1b7602f034ebee9c1bf81": {
+    "name": "AWAN MD OWNER",
+    "plan": "free",
+    "calls": 0,
+    "created": 1794838859789
+  },
+  "lumina_5a0ac3f74c16b27c8f72721978199b99": {
+    "name": "PAPA",
+    "plan": "free",
+    "calls": 0,
+    "created": 1794919471176
+  },
+  "lumina_9e68aef343b2b92b665be361c9561918": {
+    "name": "tombradly2010",
+    "plan": "free",
+    "calls": 0,
+    "created": 1794919606956,
+    "email": "tombradly2010@gmail.com",
+    "verified": true
+  },
+  "lumina_edcd50a55ca790de4b1273ae4ded5c3b": {
+    "name": "youtubeaudiodownload",
+    "plan": "free",
+    "calls": 0,
+    "created": 1794993150836
+  },
+  "lumina_7b74a1a0e49ba49441aa596015f31831": {
+    "name": "Youtubeaudiodownlaod",
+    "plan": "free",
+    "calls": 0,
+    "created": 1794993223692
+  },
+  "lumina_6042c155b811fbabc653a9ac701dc9a2": {
+    "name": "LORDY",
+    "plan": "free",
+    "calls": 0,
+    "created": 1795041572957
+  },
+  "lumina_cb0f2479bfb883641e639837e18ee61a": {
+    "name": "TJR, JURIS REVIEW FOR LAW STUDENTS",
+    "plan": "free",
+    "calls": 0,
+    "created": 1795083726012
+  },
+  "lumina_8a977c40bf21db762b5a796cf043695a": {
+    "name": "Vortex ai",
+    "plan": "free",
+    "calls": 0,
+    "created": 1795136644962
+  },
+  "lumina_7a2378821f19228e0938dfa530b382af": {
+    "name": "Nova",
+    "plan": "free",
+    "calls": 0,
+    "created": 1795343220105
+  },
+  "lumina_82dc828fbef9ab770bb4156a7ec49fd8": {
+    "name": "Ai",
+    "plan": "free",
+    "calls": 0,
+    "created": 1795795014807
+  },
+  "lumina_bdddca153ce74e00dc9e1a7f96040aae": {
+    "name": "Og",
+    "plan": "free",
+    "calls": 0,
+    "created": 1795795033267
+  },
+  "lumina_10f20dd5922014c88af904d8990fd4b2": {
+    "name": "ANDILE",
+    "plan": "free",
+    "calls": 0,
+    "created": 1795812584957
+  },
+  "lumina_88094e697f4e470bb1ac0298502bb259": {
+    "name": "XENORIZE MD",
+    "plan": "free",
+    "calls": 0,
+    "created": 1795818763414
+  },
+  "lumina_fd33e59d21f34bcee04aab3af0d1a910": {
+    "name": "Kelo bot",
+    "plan": "free",
+    "calls": 0,
+    "created": 1796340699165
+  }
+}
