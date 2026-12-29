@@ -176,6 +176,20 @@ async function ytSearch(query) {
   const title = html.match(/"title":\{"runs":\[\{"text":"([^"]{3,120})/)?.[1] || 'Unknown'
   return { id, title, url: 'https://youtu.be/' + id }
 }
+// validate a downloaded buffer is real media, not an HTML error page
+function looksLikeMedia(buf) {
+  if (!buf || buf.length < 10000) return false
+  const h = buf.subarray(0, 16)
+  if (h[0] === 0x49 && h[1] === 0x44 && h[2] === 0x33) return true            // ID3 (mp3)
+  if (h[0] === 0xff && (h[1] & 0xe0) === 0xe0) return true                     // raw MPEG audio
+  if (h.subarray(4, 8).toString() === 'ftyp') return true                      // mp4/m4a/mov
+  if (h[0] === 0x4f && h[1] === 0x67 && h[2] === 0x67 && h[3] === 0x53) return true // OggS
+  if (h[0] === 0x1a && h[1] === 0x45 && h[2] === 0xdf && h[3] === 0xa3) return true // Matroska/WebM
+  if (h[0] === 0x46 && h[1] === 0x4c && h[2] === 0x41 && h[3] === 0x43) return true // FLAC
+  if (h[0] === 0x52 && h[1] === 0x49 && h[2] === 0x46 && h[3] === 0x46) return true // RIFF (wav)
+  return false
+}
+
 async function ytdl(ytUrl, mode) {
   // primary: SaveTube API (works for Vevo/main-catalog; ~60s for full audio)
   try {
@@ -186,7 +200,10 @@ async function ytdl(ytUrl, mode) {
   try {
     const url = await ytdlpDirect(ytUrl, mode)
     const r = await fetch(url, { headers: { 'User-Agent': UA['User-Agent'] }, signal: AbortSignal.timeout(240000) })
-    if (r.ok) return { buffer: Buffer.from(await r.arrayBuffer()), title: 'media' }
+    if (r.ok) {
+      const buf = Buffer.from(await r.arrayBuffer())
+      if (looksLikeMedia(buf)) return { buffer: buf, title: 'media' }
+    }
   } catch {}
   // fallback 2: Omegatech resolver → stream direct URL
   try {
@@ -194,7 +211,10 @@ async function ytdl(ytUrl, mode) {
     const du = j?.data?.url || j?.data?.data?.url
     if (du) {
       const r = await fetch(du, { headers: { 'User-Agent': UA['User-Agent'] }, signal: AbortSignal.timeout(240000) })
-      if (r.ok) return { buffer: Buffer.from(await r.arrayBuffer()), title: j.data.title || 'media' }
+      if (r.ok) {
+        const buf = Buffer.from(await r.arrayBuffer())
+        if (looksLikeMedia(buf)) return { buffer: buf, title: j.data.title || 'media' }
+      }
     }
   } catch {}
   throw new Error('All download providers failed (SaveTube, yt-dlp, Omegatech)')
@@ -229,7 +249,10 @@ async function savetubeFetch(ytUrl, mode) {
       }
       if (!du) continue
       const r = await fetch(du, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(300000) })
-      if (r.ok) return { buffer: Buffer.from(await r.arrayBuffer()), title: j.title }
+      if (r.ok) {
+        const buf = Buffer.from(await r.arrayBuffer())
+        if (looksLikeMedia(buf)) return { buffer: buf, title: j.title }
+      }
     } catch {}
   }
   return null
