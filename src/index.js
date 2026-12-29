@@ -209,11 +209,15 @@ async function ytdl(ytUrl, mode) {
   try {
     const j = await J('https://api.omegatech.app/api/download/youtube?action=download&url=' + encodeURIComponent(ytUrl), 60000)
     const d = j?.data || {}
+    // shape v2 (2026-12): top-level downloadUrl + allMedias[] (qualities, no urls)
+    // shape v1 (older): d.audio.mp3/m4a + d.videoFormats
     const mp3 = (typeof d.audio?.mp3 === 'object' ? d.audio.mp3 : null) || null
     const m4a = (typeof d.audio?.m4a === 'object' ? d.audio.m4a : null) || null
-    const du = mode === 'audio'
+    const v2url = (typeof d.downloadUrl === 'string' && d.downloadUrl) || null
+    const du = v2url
+      || (mode === 'audio'
       ? (mp3?.downloadUrl || m4a?.downloadUrl || d.audio?.downloadUrl || d.video?.downloadUrl || null)
-      : ([...(d.videoFormats || [])].sort((a, b) => a.height - b.height).find(v => v.height >= 360 && v.height <= 720)?.downloadUrl || d.video?.downloadUrl || mp3?.downloadUrl || null)
+      : ([...(d.videoFormats || [])].sort((a, b) => a.height - b.height).find(v => v.height >= 360 && v.height <= 720)?.downloadUrl || d.video?.downloadUrl || mp3?.downloadUrl || null))
     if (du) {
       const r = await fetch(du, { headers: { 'User-Agent': UA['User-Agent'] }, signal: AbortSignal.timeout(240000) })
       if (r.ok) {
