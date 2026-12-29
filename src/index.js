@@ -208,12 +208,17 @@ async function ytdl(ytUrl, mode) {
   // fallback 2: Omegatech resolver → stream direct URL
   try {
     const j = await J('https://api.omegatech.app/api/download/youtube?action=download&url=' + encodeURIComponent(ytUrl), 60000)
-    const du = j?.data?.url || j?.data?.data?.url
+    const d = j?.data || {}
+    const mp3 = (typeof d.audio?.mp3 === 'object' ? d.audio.mp3 : null) || null
+    const m4a = (typeof d.audio?.m4a === 'object' ? d.audio.m4a : null) || null
+    const du = mode === 'audio'
+      ? (mp3?.downloadUrl || m4a?.downloadUrl || d.audio?.downloadUrl || d.video?.downloadUrl || null)
+      : (d.video?.downloadUrl || d.videoFormats?.find(v => v.height >= 360)?.downloadUrl || mp3?.downloadUrl || null)
     if (du) {
       const r = await fetch(du, { headers: { 'User-Agent': UA['User-Agent'] }, signal: AbortSignal.timeout(240000) })
       if (r.ok) {
         const buf = Buffer.from(await r.arrayBuffer())
-        if (looksLikeMedia(buf)) return { buffer: buf, title: j.data.title || 'media' }
+        if (looksLikeMedia(buf)) return { buffer: buf, title: d.title || 'media' }
       }
     }
   } catch {}
