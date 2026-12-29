@@ -3,6 +3,7 @@
 import express from 'express'
 import crypto from 'crypto'
 import fs from 'fs'
+import path from 'node:path'
 import https from 'node:https'
 import { execFile } from 'node:child_process'
 import { buildDocsHTML } from './docs.js'
@@ -10,7 +11,7 @@ import { buildLandingHTML } from './landing.js'
 
 const PORT = process.env.PORT || 25680
 const BASE = 'https://api.zukoxmd.my.id'
-const KEY_FILE = '/var/lib/pterodactyl/volumes/nexusapi/keys.json'
+const KEY_FILE = process.env.KEY_FILE || '/data/keys.json'
 const app = express()
 app.disable('x-powered-by')
 app.use(express.json({ limit: '10kb' }))
@@ -49,7 +50,7 @@ app.use((req, res, next) => {
 // ---------- keys (persisted) ----------
 let KEYS = {}
 try { KEYS = JSON.parse(fs.readFileSync(KEY_FILE, 'utf8')) } catch {}
-const saveKeys = () => fs.writeFileSync(KEY_FILE, JSON.stringify(KEYS, null, 2))
+const saveKeys = () => { try { fs.mkdirSync(path.dirname(KEY_FILE), { recursive: true }); fs.writeFileSync(KEY_FILE, JSON.stringify(KEYS, null, 2)) } catch (e) { console.error('[LUMINA] saveKeys failed:', e.message) } }
 if (!Object.keys(KEYS).length) {
   KEYS['lumina_master_9f3Kv2Xq8wR7nT5e'] = { name: 'owner', plan: 'owner', calls: 0, created: Date.now() }
   KEYS['lumina_demo_2026'] = { name: 'demo', plan: 'demo', calls: 0, created: Date.now() }
