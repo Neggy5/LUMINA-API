@@ -213,7 +213,7 @@ async function ytdl(ytUrl, mode) {
     const m4a = (typeof d.audio?.m4a === 'object' ? d.audio.m4a : null) || null
     const du = mode === 'audio'
       ? (mp3?.downloadUrl || m4a?.downloadUrl || d.audio?.downloadUrl || d.video?.downloadUrl || null)
-      : (d.video?.downloadUrl || d.videoFormats?.find(v => v.height >= 360)?.downloadUrl || mp3?.downloadUrl || null)
+      : (d.video?.downloadUrl || [...(d.videoFormats || [])].sort((a, b) => a.height - b.height).find(v => v.height >= 360)?.downloadUrl || mp3?.downloadUrl || null)
     if (du) {
       const r = await fetch(du, { headers: { 'User-Agent': UA['User-Agent'] }, signal: AbortSignal.timeout(240000) })
       if (r.ok) {
