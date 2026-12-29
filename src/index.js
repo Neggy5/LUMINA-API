@@ -14,6 +14,10 @@ const BASE = 'https://api.zukoxmd.my.id'
 const KEY_FILE = process.env.KEY_FILE || '/data/keys.json'
 const app = express()
 app.disable('x-powered-by')
+// self-hosted file service FIRST (needs raw bodies, before json/urlencoded parsers)
+import { mountFiles } from './files.js'
+globalThis.__luminaGetKeys = () => KEYS
+mountFiles(app)
 app.use(express.json({ limit: '10kb' }))
 // ── security headers ──
 app.use((req, res, next) => {
@@ -95,7 +99,7 @@ const DAILY_FREE = 200
 const PLAN_LIMITS = { free: 200, basic: 1000, pro: 5000, ultra: 20000, demo: 200, master: Infinity, owner: Infinity }
 function auth(req, res, next) {
   const h = req.headers.authorization || ''
-  const key = h.startsWith('Bearer ') ? h.slice(7) : (req.query.key || '')
+  const key = h.startsWith('Bearer ') ? h.slice(7) : (req.headers['x-api-key'] || req.query.key || '')
   if (!key) return res.status(401).json({ ok: false, error: 'Missing API key — get a FREE key at ' + BASE + '/keys' })
   const e = KEYS[key]
   if (!e) return res.status(403).json({ ok: false, error: 'Invalid API key — get a free one at ' + BASE + '/keys' })
