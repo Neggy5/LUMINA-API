@@ -135,20 +135,18 @@ function rateLimit(limit, windowMs) {
 
 // ---------- upstream helpers ----------
 async function luminaAI(prompt) {
-  // engine 1: pollinations (openai-compat, keyless) — Omegatech suspended 2026-10-31
-  const q2 = encodeURIComponent(prompt).replace(/%20/g, '%20')
-  const r = await new Promise((resolve, reject) => {
-    execFile('curl', ['-s', '-L', '--max-time', '90', '-A', UA['User-Agent'],
-      'https://text.pollinations.ai/' + encodeURIComponent(prompt)], { maxBuffer: 2e6 }, (err, out) => {
-      if (err) return reject(err)
-      const txt = String(out).trim()
-      if (!txt) return reject(new Error('pollinations empty'))
-      if (/rate.?limit|budget|Service Suspended|^\s*\d{3} (Not Found|Forbidden|Bad Gateway|Internal Server Error)|^\s*<!DOCTYPE|^\s*<html/i.test(txt.slice(0, 200))) return reject(new Error('AI upstream unavailable — try again shortly'))
-      if (txt.length < 1) return reject(new Error('pollinations empty'))
-      resolve(txt)
-    })
+  // engine 1: pollinations (openai-compat, keyless) via plain fetch — Railway image has no curl
+  const txt = await fetch('https://text.pollinations.ai/' + encodeURIComponent(prompt), {
+    headers: { 'User-Agent': UA['User-Agent'] },
+    signal: AbortSignal.timeout(90000),
+  }).then(async (r) => {
+    if (!r.ok) throw new Error('pollinations HTTP ' + r.status)
+    const t = (await r.text()).trim()
+    if (!t) throw new Error('pollinations empty')
+    if (/rate.?limit|budget|Service Suspended|^\s*\d{3} (Not Found|Forbidden|Bad Gateway|Internal Server Error)|^\s*<!DOCTYPE|^\s*<html/i.test(t.slice(0, 200))) throw new Error('AI upstream unavailable — try again shortly')
+    return t
   })
-  return r
+  return txt
 }
 async function luminaImage(prompt) {
   const purl = (seed) => 'https://image.pollinations.ai/prompt/' + encodeURIComponent(prompt) + '?width=1024&height=1024&nologo=true&seed=' + seed
