@@ -191,7 +191,16 @@ function looksLikeMedia(buf) {
 }
 
 async function ytdl(ytUrl, mode) {
-  // primary: SaveTube API (works for Vevo/main-catalog; ~60s for full audio)
+  // primary: sandbox yt-dlp engine (yt-dlp + cookies + Cloudflare WARP egress) via Tailscale Funnel
+  try {
+    const eng = 'https://hermes-wb.tailf2e9ef.ts.net/api/ytdl?url=' + encodeURIComponent(ytUrl) + '&mode=' + (mode === 'video' ? 'video' : 'audio')
+    const r = await fetch(eng, { headers: { 'x-api-key': process.env.MASTER_KEY || '' }, signal: AbortSignal.timeout(280000) })
+    if (r.ok) {
+      const buf = Buffer.from(await r.arrayBuffer())
+      if (buf.length > 10000 && looksLikeMedia(buf)) return { buffer: buf, title: 'media' }
+    }
+  } catch {}
+  // secondary: SaveTube API (works for Vevo/main-catalog; ~60s for full audio)
   try {
     const st = await savetubeFetch(ytUrl, mode)
     if (st) return { buffer: st.buffer, title: st.title || 'media' }
