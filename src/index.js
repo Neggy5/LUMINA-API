@@ -138,7 +138,7 @@ async function luminaAI(prompt) {
   // engine 0: OUR OWN qwen (ollama on hermes-wb via Tailscale Funnel) — private, no rate limits
   try {
     const r = await fetch('https://hermes-wb.tailf2e9ef.ts.net/api/llm?q=' + encodeURIComponent(String(prompt).slice(0, 4000)), {
-      headers: { 'x-api-key': MASTER_KEY },
+      headers: { 'x-api-key': process.env.MASTER_KEY || '' },
       signal: AbortSignal.timeout(120000),
     })
     if (r.ok) {
