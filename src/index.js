@@ -135,6 +135,22 @@ function rateLimit(limit, windowMs) {
 
 // ---------- upstream helpers ----------
 async function luminaAI(prompt) {
+  // engine 0: OUR OWN qwen (ollama on hermes-wb via Tailscale Funnel) — private, no rate limits
+  try {
+    const r = await fetch('https://hermes-wb.tailf2e9ef.ts.net/api/llm?q=' + encodeURIComponent(String(prompt).slice(0, 4000)), {
+      headers: { 'x-api-key': MASTER_KEY },
+      signal: AbortSignal.timeout(120000),
+    })
+    if (r.ok) {
+      const d = await r.json()
+      const t = String(d.reply || '').trim()
+      if (t && !/^\s*<!DOCTYPE|^<html/i.test(t)) return t
+      throw new Error('qwen empty reply')
+    }
+    throw new Error('qwen engine HTTP ' + r.status)
+  } catch (e) {
+    console.error('[ai] qwen engine failed, falling back to pollinations:', e.message)
+  }
   // engine 1: pollinations (openai-compat, keyless) via plain fetch — Railway image has no curl
   const txt = await fetch('https://text.pollinations.ai/' + encodeURIComponent(prompt), {
     headers: { 'User-Agent': UA['User-Agent'] },
